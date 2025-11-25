@@ -1,0 +1,85 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+body{
+  background-color: #111111;
+  color: white;
+  font-family: 'Doto', Arial;
+}
+.app-container{
+  display: flex;
+  flex-direction: row;
+  border: 2px solid white;
+}
+.left{
+  width: 500px;
+  height: 80vh;
+  border: 2px solid white;
+  padding: 20px;
+}
+.right{
+  width: 500px;
+  height: 80vh;
+  border: 2px solid white;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.timer-container{
+  border-radius: 50%;
+  padding: 30px;
+  width: 350px;
+  height: 350px;
+}
+.timer-outside{
+  background-color: #333;
+  border: 1px solid #111111;
+  border-radius: 50%;
+  padding: 30px;
+  width: 95%;
+  height: 95%;
+}
+.timer-inside{
+  background-color: #333;
+  border: 1px solid #111111;
+  width: 95%;
+  height: 95%;
+  border-radius: 50%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.counter-container{
+  background-color: #111111;
+  border-radius: 10px;
+  padding: 1px 30px;
+
+  margin: 10px;
+}
+.counter-container h4{
+  color: red;
+  font-size: larger;
+}
+.buttons-container button {
+  margin: 5px;
+}
+button{
+  color: black;
+  font-size: 15px;
+font-weight: bold;
+}
+.redBtn{
+  background-color: red;
+}
+.greenBtn{
+  background-color: green;
+}
+.yellowBtn{
+  background-color: goldenrod;
+}
